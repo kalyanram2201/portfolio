@@ -5,7 +5,7 @@ export const skillCategories = [
     skills: [
       { name: 'Python', level: 90 },
       { name: 'C', level: 75 },
-      { name: 'C++', level: 70 },
+      { name: 'C++', level: 40 },
       { name: 'Java', level: 80 },
     ],
   },
@@ -45,12 +45,14 @@ export const skillCategories = [
       { name: 'Model Building', level: 80 },
       { name: 'CNNs', level: 70 },
       { name: 'RNNs', level: 65 },
+      { name: 'DL', level: 75 },
+      { name: 'OpenCV', level: 65 },
       { name: 'NLP', level: 70 },
       { name: 'EDA', level: 85 },
     ],
   },
   {
-    category: 'Core CS',
+    category: 'Core Computer Science',
     icon: 'book',
     skills: [
       { name: 'DSA', level: 85 },

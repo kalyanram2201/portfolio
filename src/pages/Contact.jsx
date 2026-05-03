@@ -1,4 +1,4 @@
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Helmet } from 'react-helmet-async';
 import emailjs from '@emailjs/browser';
@@ -19,26 +19,49 @@ export default function Contact() {
   const [sent, setSent] = useState(false);
   const [error, setError] = useState('');
 
+  const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+  const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+  const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+  useEffect(() => {
+    if (publicKey) {
+      emailjs.init(publicKey);
+    }
+  }, [publicKey]);
+
   const handleSubmit = (e) => {
     e.preventDefault();
     setSending(true);
     setError('');
 
+    if (!serviceId || !templateId || !publicKey) {
+      setError(
+        'EmailJS is not configured. Please add VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, and VITE_EMAILJS_PUBLIC_KEY to your .env file.'
+      );
+      setSending(false);
+      return;
+    }
+
+    if (!formRef.current) {
+      setError('Form is unavailable. Please refresh the page and try again.');
+      setSending(false);
+      return;
+    }
+
     emailjs
-      .sendForm(
-        'YOUR_SERVICE_ID',
-        'YOUR_TEMPLATE_ID',
-        formRef.current,
-        'YOUR_PUBLIC_KEY'
-      )
+      .sendForm(serviceId, templateId, formRef.current)
       .then(() => {
         setSent(true);
         setSending(false);
         formRef.current.reset();
         setTimeout(() => setSent(false), 4000);
       })
-      .catch(() => {
-        setError('Something went wrong. Please try again or email me directly.');
+      .catch((err) => {
+        setError(
+          err?.text || err?.message
+            ? `Something went wrong: ${err.text || err.message}`
+            : 'Something went wrong. Please try again or email me directly.'
+        );
         setSending(false);
       });
   };
@@ -189,7 +212,7 @@ export default function Contact() {
                     </label>
                     <input
                       type="text"
-                      name="user_name"
+                      name="name"
                       required
                       className="w-full px-4 py-2.5 rounded-xl bg-gray-100 dark:bg-dark-700 border border-gray-200 dark:border-dark-600 text-gray-900 dark:text-gray-100 text-sm focus:outline-none focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/30 transition-colors"
                       placeholder="Your name"
@@ -201,7 +224,7 @@ export default function Contact() {
                     </label>
                     <input
                       type="email"
-                      name="user_email"
+                      name="email"
                       required
                       className="w-full px-4 py-2.5 rounded-xl bg-gray-100 dark:bg-dark-700 border border-gray-200 dark:border-dark-600 text-gray-900 dark:text-gray-100 text-sm focus:outline-none focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan/30 transition-colors"
                       placeholder="your@email.com"

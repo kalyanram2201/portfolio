@@ -1,7 +1,10 @@
 import { motion } from 'framer-motion';
 import { FiClock, FiArrowRight } from 'react-icons/fi';
+import { useNavigate } from 'react-router-dom';
 
 export default function BlogCard({ post, index }) {
+  const navigate = useNavigate();
+
   return (
     <motion.article
       initial={{ opacity: 0, y: 40 }}
@@ -9,6 +12,7 @@ export default function BlogCard({ post, index }) {
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
       whileHover={{ y: -6 }}
+      onClick={() => navigate(`/blog/${post.id}`)}
       className="group glass-card overflow-hidden cursor-pointer"
     >
       <div className="relative h-44 overflow-hidden">

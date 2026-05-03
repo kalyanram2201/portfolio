@@ -11,6 +11,7 @@ import Projects from './pages/Projects';
 import Experience from './pages/Experience';
 import Certifications from './pages/Certifications';
 import Blog from './pages/Blog';
+import BlogPost from './pages/BlogPost';
 import Contact from './pages/Contact';
 
 function App() {
@@ -30,6 +31,7 @@ function App() {
                   <Route path="/experience" element={<Experience />} />
                   <Route path="/certifications" element={<Certifications />} />
                   <Route path="/blog" element={<Blog />} />
+                  <Route path="/blog/:id" element={<BlogPost />} />
                   <Route path="/contact" element={<Contact />} />
                 </Routes>
               </AnimatePresence>

@@ -48,7 +48,7 @@ export default function Timeline({ items, type = 'experience' }) {
                     {item.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-2 py-0.5 text-xs font-medium rounded-full bg-dark-600/50 text-gray-400"
+                        className="px-2 py-0.5 text-xs font-medium rounded-full bg-gray-200 dark:bg-dark-600/50 text-gray-700 dark:text-gray-400 border border-gray-300 dark:border-gray-600"
                       >
                         {tag}
                       </span>

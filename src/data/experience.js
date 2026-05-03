@@ -10,7 +10,7 @@ export const experiences = [
       'Integrated ML models into real-time apps using Python & Flask',
       'Worked on feature engineering and model deployment strategies',
     ],
-    tags: ['Python', 'Flask', 'Machine Learning', 'Model Deployment'],
+    tags: ['Python', 'Flask', 'Machine Learning', 'Model Deployment','ML Pipelines','AI Architecture'],
   },
   {
     id: 2,
@@ -25,6 +25,21 @@ export const experiences = [
     ],
     tags: ['Data Cleaning', 'Automation', 'Data Validation', 'Python'],
   },
+  {
+    id: 3,
+    role: 'Full Stack Web Development Intern in MERN',
+    company: 'Web Stack Academy',
+    duration: 'Mar 2026 - Apr 2026',
+    type: 'Internship',
+    description: [
+      'Completed hands-on training in MERN stack development, building foundational skills in React, Node.js, Express.js, and MongoDB',
+      'Developed and tested RESTful APIs using Express.js and validated endpoints using Postman',
+      'Built full-stack project components including frontend UI in React and backend services with Node.js',
+      'Worked with MongoDB for database design, CRUD operations, and data integration',
+      'Gained practical experience in client-server architecture and end-to-end web application development'
+    ],
+    tags: ['MERN Stack', 'React', 'Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'Postman'],
+  },
 ];
 
 export const education = [
@@ -33,7 +48,7 @@ export const education = [
     degree: 'B.E. in Computer Science & Engineering',
     institution: 'MVSR Engineering College',
     duration: 'Sep 2023 - Present',
-    score: 'CGPA: 9.27/10',
+    score: 'CGPA: 9.21/10',
   },
   {
     id: 2,

@@ -35,42 +35,24 @@ export default function About() {
                 Who I Am
               </h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-                I&apos;m Kalyanram Akula, a Computer Science Engineering student at MVSR
-                Engineering College with a CGPA of 9.27/10. I&apos;m passionate about
-                building intelligent systems that solve real-world problems.
+                I’m Kalyanram Akula, a Computer Science Engineering student with a strong interest in building technology that goes beyond theory and creates real impact. I’m naturally curious about how systems work — whether it’s understanding data, designing scalable applications, or solving problems with intelligent approaches.
               </p>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-                My journey spans across AI/ML Engineering, Full Stack Development,
-                and Data Science. From building AI-powered agricultural platforms to
-                creating student performance trackers, I love turning ideas into
-                impactful products.
-              </p>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Currently working as an AI/ML Intern at Shamgar Software Solutions,
-                where I build ML pipelines and integrate models into real-time
-                applications. I&apos;m always eager to learn, collaborate, and push
-                the boundaries of what technology can achieve.
-              </p>
-            </div>
 
-            <div className="glass-card p-6">
-              <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">
-                Quick Info
-              </h2>
-              <div className="space-y-3">
-                <div className="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-                  <FiMapPin className="text-neon-cyan shrink-0" size={18} />
-                  <span>Telangana, India</span>
-                </div>
-                <div className="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-                  <FiMail className="text-neon-cyan shrink-0" size={18} />
-                  <span>kalyanramakula2201@gmail.com</span>
-                </div>
-                <div className="flex items-center gap-3 text-gray-600 dark:text-gray-400">
-                  <FiPhone className="text-neon-cyan shrink-0" size={18} />
-                  <span>+91-7386333160</span>
-                </div>
-              </div>
+              <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
+                Over time, I’ve explored multiple areas including AI/ML, full-stack development, and data science. This has helped me develop a balanced perspective — not just focusing on models or code individually, but understanding how everything connects to form complete, usable systems. I enjoy working on projects that combine logic, data, and user experience, especially when they solve practical challenges.
+              </p>
+
+              <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
+                I’ve worked on projects ranging from AI-driven platforms that assist in decision-making to interactive web applications designed for real users. These experiences have strengthened my ability to take an idea from concept to implementation, while paying attention to both performance and usability.
+              </p>
+
+              <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
+                I have completed an AI/ML internship where I worked on building machine learning pipelines, handling data, and integrating models into real-time applications. This experience gave me practical exposure to how intelligent systems are developed and deployed beyond a classroom environment.
+              </p>
+
+              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+                I’m always looking to improve, explore new technologies, and take on challenges that push my thinking. My goal is to build systems that are not only technically strong, but also meaningful and impactful in real-world scenarios.
+              </p>
             </div>
           </motion.div>
 
@@ -115,7 +97,7 @@ export default function About() {
                   My Mission
                 </h3>
                 <p className="text-xs text-gray-500 dark:text-gray-500">
-                  Build AI solutions that create real impact
+                  Build impactful solutions using AI, Data Science, and Web Development.
                 </p>
               </div>
               <div className="glass-card p-5 text-center">
@@ -124,8 +106,28 @@ export default function About() {
                   My Passion
                 </h3>
                 <p className="text-xs text-gray-500 dark:text-gray-500">
-                  Learning, building, and sharing knowledge
+                  Learn, build, and share knowledge.
                 </p>
+              </div>
+            </div>
+
+            <div className="glass-card p-6">
+              <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">
+                Quick Info
+              </h2>
+              <div className="space-y-3">
+                <div className="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                  <FiMapPin className="text-neon-cyan shrink-0" size={18} />
+                  <span>Telangana, India</span>
+                </div>
+                <div className="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                  <FiMail className="text-neon-cyan shrink-0" size={18} />
+                  <span>kalyanramakula2201@gmail.com</span>
+                </div>
+                <div className="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                  <FiPhone className="text-neon-cyan shrink-0" size={18} />
+                  <span>+91-7386333160</span>
+                </div>
               </div>
             </div>
           </motion.div>
