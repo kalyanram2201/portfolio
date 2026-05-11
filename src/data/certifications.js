@@ -41,6 +41,13 @@ export const certifications = [
     date: 'Mar 2026 - Apr 2026',
     credential: 'https://drive.google.com/file/d/1wcAyujPzapeYsSYabE_Chj2Z8qtRRXi0/view?usp=sharing',
   },
+  {
+    id: 7,
+    title: 'Certificate of Internship in Frontend Web Development',
+    issuer: 'Black Legal Associates',
+    date: 'Feb 2026 - May 2026',
+    credential: 'https://drive.google.com/file/d/1rHDm8Jue6ZJO8EIHBxNymOivYolNWN5_/view?usp=sharing',
+  }
 ];
 
 export const achievements = [
