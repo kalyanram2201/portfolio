@@ -40,6 +40,21 @@ export const experiences = [
     ],
     tags: ['MERN Stack', 'React', 'Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'Postman'],
   },
+  {
+    id: 4,
+    role: 'Frontend Web Development Intern',
+    company: 'Black Legal Associates',
+    duration: 'Feb 2026 - May 2026',
+    type: 'Internship',
+    description: [
+      'Designed and developed the official website for Black Legal Associates with a modern and professional user interface',
+      'Built responsive frontend components to ensure seamless accessibility across desktop and mobile devices',
+      'Implemented interactive UI sections and optimized website structure for better user experience and navigation',
+      'Collaborated with legal professionals to understand requirements and convert ideas into functional web solutions',
+      'Enhanced the online presence of the law firm by creating a clean, user-friendly, and impactful website design'
+    ],
+    tags: ['Frontend Development', 'React', 'JavaScript', 'HTML', 'CSS', 'Responsive Design', 'UI/UX'],
+  },
 ];
 
 export const education = [
