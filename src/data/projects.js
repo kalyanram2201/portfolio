@@ -14,7 +14,7 @@ export const projects = [
     ],
     tags: ['MERN Stack', 'Flask', 'Machine Learning', 'REST API', 'Python','Deep Learning','NLP','Image Processing'],
     github: 'https://github.com/kalyanram2201/Krishi-Sathi---Smart-Agriculture-Platform.git',
-    live: 'https://krishsathi.netlify.app/',
+    live: 'https://krishi-sathi-frontend.onrender.com',
     image: 'https://www.theindiaforum.in/sites/default/files/styles/cover_story/public/field/image/2022/06/21/ramkumar-radhakrishnan-wikimedia-1622193304-1622193304.jpeg.webp',
   },
   {
