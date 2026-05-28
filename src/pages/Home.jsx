@@ -1,11 +1,17 @@
-import { useEffect, useMemo, useState } from 'react';
-import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet-async';
-import { TypeAnimation } from 'react-type-animation';
-import Particles, { initParticlesEngine } from '@tsparticles/react';
-import { loadSlim } from '@tsparticles/slim';
-import { FiGithub, FiLinkedin, FiArrowDown, FiDownload, FiCode } from 'react-icons/fi';
-import { Link } from 'react-router-dom';
+import { useEffect, useMemo, useState } from "react";
+import { motion } from "framer-motion";
+import { Helmet } from "react-helmet-async";
+import { TypeAnimation } from "react-type-animation";
+import Particles, { initParticlesEngine } from "@tsparticles/react";
+import { loadSlim } from "@tsparticles/slim";
+import {
+  FiGithub,
+  FiLinkedin,
+  FiArrowDown,
+  FiDownload,
+  FiCode,
+} from "react-icons/fi";
+import { Link } from "react-router-dom";
 
 export default function Home() {
   const [init, setInit] = useState(false);
@@ -19,12 +25,12 @@ export default function Home() {
   const particlesOptions = useMemo(
     () => ({
       fullScreen: false,
-      background: { color: { value: 'transparent' } },
+      background: { color: { value: "transparent" } },
       fpsLimit: 60,
       particles: {
-        color: { value: ['#00f5ff', '#00b4ff', '#39ff14'] },
+        color: { value: ["#00f5ff", "#00b4ff", "#39ff14"] },
         links: {
-          color: '#00f5ff',
+          color: "#00f5ff",
           distance: 150,
           enable: true,
           opacity: 0.15,
@@ -33,23 +39,23 @@ export default function Home() {
         move: {
           enable: true,
           speed: 0.8,
-          direction: 'none',
+          direction: "none",
           random: true,
           straight: false,
-          outModes: { default: 'bounce' },
+          outModes: { default: "bounce" },
         },
         number: {
           density: { enable: true, area: 900 },
           value: 50,
         },
         opacity: { value: { min: 0.1, max: 0.4 } },
-        shape: { type: 'circle' },
+        shape: { type: "circle" },
         size: { value: { min: 1, max: 3 } },
       },
       interactivity: {
         events: {
-          onHover: { enable: true, mode: 'grab' },
-          onClick: { enable: true, mode: 'push' },
+          onHover: { enable: true, mode: "grab" },
+          onClick: { enable: true, mode: "push" },
         },
         modes: {
           grab: { distance: 140, links: { opacity: 0.3 } },
@@ -58,14 +64,17 @@ export default function Home() {
       },
       detectRetina: true,
     }),
-    []
+    [],
   );
 
   return (
     <>
       <Helmet>
         <title>Kalyanram Akula | Portfolio</title>
-        <meta name="description" content="Kalyanram Akula - AI/ML Engineer, Full Stack Developer, and Data Scientist. Explore my projects, skills, and experience." />
+        <meta
+          name="description"
+          content="Kalyanram Akula - AI/ML Engineer, Full Stack Developer, and Data Scientist. Explore my projects, skills, and experience."
+        />
       </Helmet>
 
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
@@ -108,7 +117,7 @@ export default function Home() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-4xl sm:text-5xl md:text-7xl font-extrabold mb-4"
           >
-            <span className="gradient-text">Kalyanram</span>{' '}
+            <span className="gradient-text">Kalyanram</span>{" "}
             <span className="text-gray-900 dark:text-gray-100">Akula</span>
           </motion.h1>
 
@@ -120,13 +129,13 @@ export default function Home() {
           >
             <TypeAnimation
               sequence={[
-                'AI/ML Engineer',
+                "AI/ML Engineer",
                 2000,
-                'Full Stack Developer',
+                "Full Stack Developer",
                 2000,
-                'Data Scientist',
+                "Data Scientist",
                 2000,
-                'Problem Solver',
+                "Problem Solver",
                 2000,
               ]}
               wrapper="span"
@@ -159,7 +168,7 @@ export default function Home() {
               View My Work
             </Link>
             <a
-              href="/resume.pdf"
+              href="/Kalyanram_Akula_Resume (3).pdf"
               download
               className="px-6 py-3 rounded-xl glass border border-neon-cyan/30 text-neon-cyan font-semibold hover:bg-neon-cyan/10 transition-colors flex items-center gap-2"
             >
