@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main Pages -->
+  <url>
+    <loc>https://www.kalyanramakula.me/</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kalyanramakula.me/about</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kalyanramakula.me/skills</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kalyanramakula.me/projects</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kalyanramakula.me/experience</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kalyanramakula.me/certifications</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kalyanramakula.me/blog</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kalyanramakula.me/contact</loc>
+  </url>
+
+  <!-- Blog Posts -->
+  <url>
+    <loc>https://www.kalyanramakula.me/blog/1</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kalyanramakula.me/blog/2</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kalyanramakula.me/blog/3</loc>
+  </url>
+
+</urlset>

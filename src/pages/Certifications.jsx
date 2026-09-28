@@ -1,14 +1,65 @@
-import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet-async';
-import { FiAward, FiExternalLink, FiStar, FiZap } from 'react-icons/fi';
-import { certifications, achievements } from '../data/certifications';
+import { motion } from "framer-motion";
+import { Helmet } from "react-helmet-async";
+import { FiAward, FiExternalLink, FiStar, FiZap } from "react-icons/fi";
+import { certifications, achievements } from "../data/certifications";
 
 export default function Certifications() {
   return (
     <>
       <Helmet>
         <title>Certifications & Achievements | Kalyanram Akula</title>
-        <meta name="description" content="Certifications and achievements earned by Kalyanram Akula." />
+
+        <meta
+          name="description"
+          content="Explore Kalyanram Akula's professional certifications, technical achievements, AI/ML accomplishments, and recognition in Computer Science and software development."
+        />
+
+        <meta
+          name="keywords"
+          content="Kalyanram Akula certifications, Kalyanram Akula achievements, AI ML certifications, Machine Learning certifications, Data Science certifications, Python certifications, software development achievements, Computer Science"
+        />
+
+        <meta name="author" content="Kalyanram Akula" />
+        <meta name="robots" content="index, follow" />
+
+        <link
+          rel="canonical"
+          href="https://www.kalyanramakula.me/certifications"
+        />
+
+        {/* Open Graph */}
+        <meta property="og:type" content="website" />
+        <meta
+          property="og:url"
+          content="https://www.kalyanramakula.me/certifications"
+        />
+        <meta
+          property="og:title"
+          content="Certifications & Achievements | Kalyanram Akula"
+        />
+        <meta
+          property="og:description"
+          content="Explore Kalyanram Akula's certifications, technical achievements, and recognition across AI/ML, Data Science, and software development."
+        />
+        <meta
+          property="og:image"
+          content="https://www.kalyanramakula.me/og-image.png"
+        />
+
+        {/* Twitter / X */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+          name="twitter:title"
+          content="Certifications & Achievements | Kalyanram Akula"
+        />
+        <meta
+          name="twitter:description"
+          content="Explore Kalyanram Akula's professional certifications, technical achievements, and recognition."
+        />
+        <meta
+          name="twitter:image"
+          content="https://www.kalyanramakula.me/og-image.png"
+        />
       </Helmet>
 
       <section className="section-container pt-28">
@@ -93,7 +144,9 @@ export default function Certifications() {
               >
                 <div className="flex items-center gap-2 mb-3">
                   <FiStar className="text-neon-green" size={18} />
-                  <span className="text-xs font-mono text-neon-green">{ach.year}</span>
+                  <span className="text-xs font-mono text-neon-green">
+                    {ach.year}
+                  </span>
                 </div>
                 <h3 className="font-semibold text-gray-900 dark:text-gray-100 text-sm mb-2">
                   {ach.title}

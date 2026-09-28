@@ -70,10 +70,53 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Kalyanram Akula | Portfolio</title>
+        <title>Kalyanram Akula | AI/ML Engineer & Full Stack Developer</title>
+
         <meta
           name="description"
-          content="Kalyanram Akula - AI/ML Engineer, Full Stack Developer, and Data Scientist. Explore my projects, skills, and experience."
+          content="Kalyanram Akula is an AI/ML Engineer, Full Stack Developer, and Data Scientist specializing in Machine Learning, Deep Learning, React, Python, and intelligent web applications."
+        />
+
+        <meta
+          name="keywords"
+          content="Kalyanram Akula, AI/ML Engineer, Machine Learning Engineer, Full Stack Developer, Data Scientist, Python Developer, React Developer, Deep Learning, Generative AI, RAG, AI Projects"
+        />
+
+        <meta name="author" content="Kalyanram Akula" />
+
+        <meta name="robots" content="index, follow" />
+
+        <link rel="canonical" href="https://www.kalyanramakula.me/" />
+
+        {/* Open Graph */}
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.kalyanramakula.me/" />
+        <meta
+          property="og:title"
+          content="Kalyanram Akula | AI/ML Engineer & Full Stack Developer"
+        />
+        <meta
+          property="og:description"
+          content="Explore Kalyanram Akula's portfolio, AI/ML projects, full-stack applications, technical skills, experience, and certifications."
+        />
+        <meta
+          property="og:image"
+          content="https://www.kalyanramakula.me/og-image.png"
+        />
+
+        {/* Twitter / X */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+          name="twitter:title"
+          content="Kalyanram Akula | AI/ML Engineer & Full Stack Developer"
+        />
+        <meta
+          name="twitter:description"
+          content="AI/ML Engineer and Full Stack Developer building intelligent systems and modern web applications."
+        />
+        <meta
+          name="twitter:image"
+          content="https://www.kalyanramakula.me/og-image.png"
         />
       </Helmet>
 

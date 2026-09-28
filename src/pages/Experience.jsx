@@ -1,14 +1,62 @@
-import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet-async';
-import { experiences, education } from '../data/experience';
-import Timeline from '../components/Timeline';
+import { motion } from "framer-motion";
+import { Helmet } from "react-helmet-async";
+import { experiences, education } from "../data/experience";
+import Timeline from "../components/Timeline";
 
 export default function Experience() {
   return (
     <>
       <Helmet>
-        <title>Experience | Kalyanram Akula</title>
-        <meta name="description" content="Professional experience and education history of Kalyanram Akula." />
+        <title>Experience & Education | Kalyanram Akula</title>
+
+        <meta
+          name="description"
+          content="Explore Kalyanram Akula's professional experience, AI/ML internship, education, and technical journey in Computer Science, Machine Learning, and Full Stack Development."
+        />
+
+        <meta
+          name="keywords"
+          content="Kalyanram Akula experience, Kalyanram Akula education, AI ML internship, Machine Learning experience, Computer Science Engineering, Full Stack Development, Data Science"
+        />
+
+        <meta name="author" content="Kalyanram Akula" />
+        <meta name="robots" content="index, follow" />
+
+        <link rel="canonical" href="https://www.kalyanramakula.me/experience" />
+
+        {/* Open Graph */}
+        <meta property="og:type" content="profile" />
+        <meta
+          property="og:url"
+          content="https://www.kalyanramakula.me/experience"
+        />
+        <meta
+          property="og:title"
+          content="Experience & Education | Kalyanram Akula"
+        />
+        <meta
+          property="og:description"
+          content="Explore Kalyanram Akula's professional experience, AI/ML internship, education, and technical journey."
+        />
+        <meta
+          property="og:image"
+          content="https://www.kalyanramakula.me/og-image.png"
+        />
+
+        {/* Twitter / X */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+          name="twitter:title"
+          content="Experience & Education | Kalyanram Akula"
+        />
+        <meta
+          name="twitter:description"
+          content="Explore Kalyanram Akula's AI/ML experience, education, and software development journey."
+        />
+        <meta
+          name="twitter:image"
+          content="https://www.kalyanramakula.me/og-image.png"
+        />
       </Helmet>
 
       <section className="section-container pt-28">
@@ -21,7 +69,9 @@ export default function Experience() {
           <p className="text-sm font-mono text-neon-cyan tracking-widest uppercase mb-3">
             My Journey
           </p>
-          <h1 className="section-title gradient-text inline-block">Experience & Education</h1>
+          <h1 className="section-title gradient-text inline-block">
+            Experience & Education
+          </h1>
         </motion.div>
 
         <div className="mb-20">

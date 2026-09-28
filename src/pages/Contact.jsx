@@ -1,7 +1,7 @@
-import { useState, useRef, useEffect } from 'react';
-import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet-async';
-import emailjs from '@emailjs/browser';
+import { useState, useRef, useEffect } from "react";
+import { motion } from "framer-motion";
+import { Helmet } from "react-helmet-async";
+import emailjs from "@emailjs/browser";
 import {
   FiMail,
   FiPhone,
@@ -11,13 +11,13 @@ import {
   FiCode,
   FiSend,
   FiCheck,
-} from 'react-icons/fi';
+} from "react-icons/fi";
 
 export default function Contact() {
   const formRef = useRef();
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
-  const [error, setError] = useState('');
+  const [error, setError] = useState("");
 
   const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
   const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
@@ -32,18 +32,18 @@ export default function Contact() {
   const handleSubmit = (e) => {
     e.preventDefault();
     setSending(true);
-    setError('');
+    setError("");
 
     if (!serviceId || !templateId || !publicKey) {
       setError(
-        'EmailJS is not configured. Please add VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, and VITE_EMAILJS_PUBLIC_KEY to your .env file.'
+        "EmailJS is not configured. Please add VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, and VITE_EMAILJS_PUBLIC_KEY to your .env file.",
       );
       setSending(false);
       return;
     }
 
     if (!formRef.current) {
-      setError('Form is unavailable. Please refresh the page and try again.');
+      setError("Form is unavailable. Please refresh the page and try again.");
       setSending(false);
       return;
     }
@@ -60,7 +60,7 @@ export default function Contact() {
         setError(
           err?.text || err?.message
             ? `Something went wrong: ${err.text || err.message}`
-            : 'Something went wrong. Please try again or email me directly.'
+            : "Something went wrong. Please try again or email me directly.",
         );
         setSending(false);
       });
@@ -69,8 +69,66 @@ export default function Contact() {
   return (
     <>
       <Helmet>
-        <title>Contact | Kalyanram Akula</title>
-        <meta name="description" content="Get in touch with Kalyanram Akula for collaborations, opportunities, or just to say hello." />
+        <title>
+          Contact Kalyanram Akula | AI/ML Engineer & Full Stack Developer
+        </title>
+
+        <meta
+          name="description"
+          content="Contact Kalyanram Akula for AI/ML, Full Stack Development, Machine Learning, Data Science, software development, collaborations, and professional opportunities."
+        />
+
+        <meta
+          name="keywords"
+          content="Contact Kalyanram Akula, Kalyanram Akula email, AI ML Engineer, Full Stack Developer, Machine Learning Developer, Data Scientist, software developer, collaboration"
+        />
+
+        <meta name="author" content="Kalyanram Akula" />
+
+        <meta name="robots" content="index, follow" />
+
+        <link rel="canonical" href="https://www.kalyanramakula.me/contact" />
+
+        {/* Open Graph */}
+        <meta property="og:type" content="website" />
+
+        <meta
+          property="og:url"
+          content="https://www.kalyanramakula.me/contact"
+        />
+
+        <meta
+          property="og:title"
+          content="Contact Kalyanram Akula | AI/ML Engineer & Full Stack Developer"
+        />
+
+        <meta
+          property="og:description"
+          content="Get in touch with Kalyanram Akula for AI/ML, Full Stack Development, software projects, collaborations, and professional opportunities."
+        />
+
+        <meta
+          property="og:image"
+          content="https://www.kalyanramakula.me/og-image.png"
+        />
+
+        {/* Twitter / X */}
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <meta
+          name="twitter:title"
+          content="Contact Kalyanram Akula | AI/ML Engineer & Full Stack Developer"
+        />
+
+        <meta
+          name="twitter:description"
+          content="Contact Kalyanram Akula for AI/ML, Full Stack Development, software projects, and professional opportunities."
+        />
+
+        <meta
+          name="twitter:image"
+          content="https://www.kalyanramakula.me/og-image.png"
+        />
       </Helmet>
 
       <section className="section-container pt-28">
@@ -83,9 +141,12 @@ export default function Contact() {
           <p className="text-sm font-mono text-neon-cyan tracking-widest uppercase mb-3">
             Let&apos;s Connect
           </p>
-          <h1 className="section-title gradient-text inline-block">Get In Touch</h1>
+          <h1 className="section-title gradient-text inline-block">
+            Get In Touch
+          </h1>
           <p className="section-subtitle mx-auto mt-4">
-            Have a project in mind, an opportunity, or just want to say hello? I&apos;d love to hear from you.
+            Have a project in mind, an opportunity, or just want to say hello?
+            I&apos;d love to hear from you.
           </p>
         </motion.div>
 
@@ -105,8 +166,13 @@ export default function Contact() {
                     <FiMail size={20} />
                   </div>
                   <div>
-                    <p className="text-xs text-gray-500 dark:text-gray-500">Email</p>
-                    <a href="mailto:kalyanramakula2201@gmail.com" className="text-sm font-medium text-gray-900 dark:text-gray-100 hover:text-neon-cyan transition-colors">
+                    <p className="text-xs text-gray-500 dark:text-gray-500">
+                      Email
+                    </p>
+                    <a
+                      href="mailto:kalyanramakula2201@gmail.com"
+                      className="text-sm font-medium text-gray-900 dark:text-gray-100 hover:text-neon-cyan transition-colors"
+                    >
                       kalyanramakula2201@gmail.com
                     </a>
                   </div>
@@ -117,8 +183,13 @@ export default function Contact() {
                     <FiPhone size={20} />
                   </div>
                   <div>
-                    <p className="text-xs text-gray-500 dark:text-gray-500">Phone</p>
-                    <a href="tel:+917386333160" className="text-sm font-medium text-gray-900 dark:text-gray-100 hover:text-neon-cyan transition-colors">
+                    <p className="text-xs text-gray-500 dark:text-gray-500">
+                      Phone
+                    </p>
+                    <a
+                      href="tel:+917386333160"
+                      className="text-sm font-medium text-gray-900 dark:text-gray-100 hover:text-neon-cyan transition-colors"
+                    >
                       +91-7386333160
                     </a>
                   </div>
@@ -129,7 +200,9 @@ export default function Contact() {
                     <FiMapPin size={20} />
                   </div>
                   <div>
-                    <p className="text-xs text-gray-500 dark:text-gray-500">Location</p>
+                    <p className="text-xs text-gray-500 dark:text-gray-500">
+                      Location
+                    </p>
                     <p className="text-sm font-medium text-gray-900 dark:text-gray-100">
                       Telangana, India
                     </p>
@@ -264,7 +337,7 @@ export default function Contact() {
                   className="w-full py-3 rounded-xl bg-gradient-to-r from-neon-cyan to-neon-blue text-dark-900 font-semibold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity disabled:opacity-50 neon-glow"
                 >
                   {sending ? (
-                    'Sending...'
+                    "Sending..."
                   ) : (
                     <>
                       <FiSend size={16} /> Send Message

@@ -1,14 +1,69 @@
-import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet-async';
-import { FiMapPin, FiMail, FiPhone, FiBookOpen, FiTarget, FiHeart } from 'react-icons/fi';
-import { education } from '../data/experience';
+import { motion } from "framer-motion";
+import { Helmet } from "react-helmet-async";
+import {
+  FiMapPin,
+  FiMail,
+  FiPhone,
+  FiBookOpen,
+  FiTarget,
+  FiHeart,
+} from "react-icons/fi";
+import { education } from "../data/experience";
 
 export default function About() {
   return (
     <>
       <Helmet>
-        <title>About | Kalyanram Akula</title>
-        <meta name="description" content="Learn more about Kalyanram Akula - his background, education, and passion for AI/ML and full stack development." />
+        <title>
+          About Kalyanram Akula | AI/ML Engineer & Full Stack Developer
+        </title>
+
+        <meta
+          name="description"
+          content="Learn about Kalyanram Akula, a Computer Science Engineering student and aspiring AI/ML Engineer with experience in Machine Learning, Data Science, Full Stack Development, and intelligent applications."
+        />
+
+        <meta
+          name="keywords"
+          content="About Kalyanram Akula, Kalyanram Akula AI ML, AI/ML Engineer, Machine Learning, Data Science, Full Stack Development, Computer Science Engineer"
+        />
+
+        <meta name="author" content="Kalyanram Akula" />
+
+        <meta name="robots" content="index, follow" />
+
+        <link rel="canonical" href="https://www.kalyanramakula.me/about" />
+
+        {/* Open Graph */}
+        <meta property="og:type" content="profile" />
+        <meta property="og:url" content="https://www.kalyanramakula.me/about" />
+        <meta
+          property="og:title"
+          content="About Kalyanram Akula | AI/ML Engineer & Full Stack Developer"
+        />
+        <meta
+          property="og:description"
+          content="Learn about Kalyanram Akula's education, background, AI/ML interests, and full-stack development experience."
+        />
+        <meta
+          property="og:image"
+          content="https://www.kalyanramakula.me/og-image.png"
+        />
+
+        {/* Twitter / X */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+          name="twitter:title"
+          content="About Kalyanram Akula | AI/ML Engineer & Full Stack Developer"
+        />
+        <meta
+          name="twitter:description"
+          content="Learn about Kalyanram Akula's background, education, AI/ML interests, and software development experience."
+        />
+        <meta
+          name="twitter:image"
+          content="https://www.kalyanramakula.me/og-image.png"
+        />
       </Helmet>
 
       <section className="section-container pt-28">
@@ -35,23 +90,44 @@ export default function About() {
                 Who I Am
               </h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-                I’m Kalyanram Akula, a Computer Science Engineering student with a strong interest in building technology that goes beyond theory and creates real impact. I’m naturally curious about how systems work — whether it’s understanding data, designing scalable applications, or solving problems with intelligent approaches.
+                I’m Kalyanram Akula, a Computer Science Engineering student with
+                a strong interest in building technology that goes beyond theory
+                and creates real impact. I’m naturally curious about how systems
+                work — whether it’s understanding data, designing scalable
+                applications, or solving problems with intelligent approaches.
               </p>
 
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-                Over time, I’ve explored multiple areas including AI/ML, full-stack development, and data science. This has helped me develop a balanced perspective — not just focusing on models or code individually, but understanding how everything connects to form complete, usable systems. I enjoy working on projects that combine logic, data, and user experience, especially when they solve practical challenges.
+                Over time, I’ve explored multiple areas including AI/ML,
+                full-stack development, and data science. This has helped me
+                develop a balanced perspective — not just focusing on models or
+                code individually, but understanding how everything connects to
+                form complete, usable systems. I enjoy working on projects that
+                combine logic, data, and user experience, especially when they
+                solve practical challenges.
               </p>
 
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-                I’ve worked on projects ranging from AI-driven platforms that assist in decision-making to interactive web applications designed for real users. These experiences have strengthened my ability to take an idea from concept to implementation, while paying attention to both performance and usability.
+                I’ve worked on projects ranging from AI-driven platforms that
+                assist in decision-making to interactive web applications
+                designed for real users. These experiences have strengthened my
+                ability to take an idea from concept to implementation, while
+                paying attention to both performance and usability.
               </p>
 
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-                I have completed an AI/ML internship where I worked on building machine learning pipelines, handling data, and integrating models into real-time applications. This experience gave me practical exposure to how intelligent systems are developed and deployed beyond a classroom environment.
+                I have completed an AI/ML internship where I worked on building
+                machine learning pipelines, handling data, and integrating
+                models into real-time applications. This experience gave me
+                practical exposure to how intelligent systems are developed and
+                deployed beyond a classroom environment.
               </p>
 
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                I’m always looking to improve, explore new technologies, and take on challenges that push my thinking. My goal is to build systems that are not only technically strong, but also meaningful and impactful in real-world scenarios.
+                I’m always looking to improve, explore new technologies, and
+                take on challenges that push my thinking. My goal is to build
+                systems that are not only technically strong, but also
+                meaningful and impactful in real-world scenarios.
               </p>
             </div>
           </motion.div>
@@ -80,7 +156,9 @@ export default function About() {
                     </h3>
                     <p className="text-sm text-neon-blue">{edu.institution}</p>
                     <div className="flex items-center justify-between mt-1">
-                      <span className="text-xs text-gray-500">{edu.duration}</span>
+                      <span className="text-xs text-gray-500">
+                        {edu.duration}
+                      </span>
                       <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-neon-green/10 text-neon-green">
                         {edu.score}
                       </span>
@@ -97,7 +175,8 @@ export default function About() {
                   My Mission
                 </h3>
                 <p className="text-xs text-gray-500 dark:text-gray-500">
-                  Build impactful solutions using AI, Data Science, and Web Development.
+                  Build impactful solutions using AI, Data Science, and Web
+                  Development.
                 </p>
               </div>
               <div className="glass-card p-5 text-center">
