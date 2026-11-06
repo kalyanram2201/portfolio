@@ -210,9 +210,11 @@ export default function Home() {
             >
               View My Work
             </Link>
+
             <a
-              href="/Kalyanram_Akula_Resume (3).pdf"
-              download
+              href="/Kalyanram_Akula_Resume_Master.pdf"
+              download="Kalyanram_Akula_Resume.pdf"
+              type="application/pdf"
               className="px-6 py-3 rounded-xl glass border border-neon-cyan/30 text-neon-cyan font-semibold hover:bg-neon-cyan/10 transition-colors flex items-center gap-2"
             >
               <FiDownload size={18} /> Download Resume
