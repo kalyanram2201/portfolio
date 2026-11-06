@@ -21,3 +21,11 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Local project inventory files
+project-files.txt
+project-files-clean.txt
+
+# Local project inventory files
+project-files.txt
+project-files-clean.txt

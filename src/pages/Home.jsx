@@ -174,11 +174,11 @@ export default function Home() {
               sequence={[
                 "AI/ML Engineer",
                 2000,
+                "Machine Learning Engineer",
+                2000,
+                "Generative AI & RAG Developer",
+                2000,
                 "Full Stack Developer",
-                2000,
-                "Data Scientist",
-                2000,
-                "Problem Solver",
                 2000,
               ]}
               wrapper="span"
@@ -194,8 +194,8 @@ export default function Home() {
             transition={{ duration: 0.5, delay: 0.5 }}
             className="text-gray-500 dark:text-gray-500 max-w-xl mx-auto mb-10 leading-relaxed"
           >
-            Building intelligent systems and crafting elegant solutions at the
-            intersection of AI, web development, and data science.
+            I build intelligent applications using Machine Learning, Generative
+            AI, RAG, Python, React, and modern full-stack technologies.
           </motion.p>
 
           <motion.div
@@ -264,6 +264,21 @@ export default function Home() {
               <FiArrowDown className="text-neon-cyan" size={24} />
             </motion.div>
           </motion.div>
+        </div>
+      </section>
+      <section className="section-container py-20">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">
+            AI/ML Engineer & Full Stack Developer
+          </h2>
+
+          <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+            I specialize in Machine Learning, Deep Learning, Generative AI,
+            Retrieval-Augmented Generation (RAG), Python, React, and full-stack
+            application development. I enjoy building practical AI-powered
+            applications that connect intelligent models with modern web
+            technologies and real-world problems.
+          </p>
         </div>
       </section>
     </>

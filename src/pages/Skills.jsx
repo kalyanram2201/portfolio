@@ -17,6 +17,7 @@ const iconMap = {
   database: FiDatabase,
   wrench: FiTool,
   brain: FiCpu,
+  "brain-circuit": FiCpu,
   book: FiBookOpen,
 };
 
@@ -97,7 +98,7 @@ export default function Skills() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {skillCategories.map((category, catIndex) => {
-            const Icon = iconMap[category.icon];
+            const Icon = iconMap[category.icon] || FiCode;
             return (
               <motion.div
                 key={category.category}
